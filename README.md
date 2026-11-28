@@ -2,7 +2,7 @@
 
 Official website for **The Under Cats**, an indie game studio creating brain-teasing puzzle games.
 
-🌐 **Live:** [https://theundercat.github.io](https://theundercat.github.io)
+🌐 **Live:** [https://games.under-cats.com](https://games.under-cats.com)
 
 ## Tech Stack
 
@@ -22,7 +22,8 @@ theundercat/
 │   │   ├── layout.js           ← Root layout (shared footer, fonts, SEO)
 │   │   ├── page.js             ← Home — game showcase
 │   │   ├── about/page.js       ← About Us
-│   │   ├── privacy-policy/page.js ← Privacy Policy
+│   │   ├── policy/page.js      ← Policy (privacy policy included)
+│   │   ├── delete-data/page.js ← How to delete your account and data
 │   │   ├── terms/page.js       ← Terms & Conditions
 │   │   └── not-found.js        ← 404 page
 │   ├── components/             ← 🌐 WEB: Reusable components

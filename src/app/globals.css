@@ -2390,3 +2390,20 @@ body.uv-mode-active .uv-clue:hover {
   border-color: var(--border-default);
   color: var(--text-muted);
 }
+
+/* Sub-headings inside text pages (policy sections 1.1, 1.2, …) */
+.content-box h3 {
+  font-family: var(--font-display);
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin-top: var(--sp-6);
+  margin-bottom: var(--sp-2);
+}
+
+/* The page body is a centred column, so these sections shrank to two cards
+   wide and left the third card alone on a row. */
+.features-section,
+.reviews-section {
+  width: 100%;
+}

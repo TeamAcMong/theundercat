@@ -19,7 +19,7 @@ export default function PolicyPage() {
       <main className="page-main">
         <div className="content-box fade-in delay-3">
           <p className="effective-date">
-            <strong>Effective Date:</strong> 05/05/2026
+            <strong>Effective Date:</strong> 28/11/2026
           </p>
 
           <p>
@@ -45,27 +45,30 @@ export default function PolicyPage() {
               played, etc.
             </li>
             <li>
-              <strong>Ad Data:</strong> Collected by Google AdMob/AdSense SDK
-              for ad performance.
+              <strong>Ad Data:</strong> Collected by the advertising SDK a game
+              uses, to deliver ads and measure their performance.
             </li>
           </ul>
 
           <h3>1.2 How We Use Your Information</h3>
           <ul>
             <li>Improve gameplay experience and performance.</li>
-            <li>Show relevant ads via Google AdMob.</li>
+            <li>Show ads through the advertising services listed below.</li>
             <li>Analyze usage via Google Firebase or Google Analytics.</li>
+            <li>Find and fix crashes.</li>
           </ul>
 
           <h3>1.3 Third-Party Services</h3>
-          <p>Our games may use services like:</p>
+          <p>Depending on the game, our games may use services like:</p>
           <ul>
+            <li>Google Firebase (Analytics, Crashlytics, Remote Config)</li>
             <li>Google AdMob</li>
-            <li>Google Firebase Analytics</li>
             <li>Google Play Services</li>
+            <li>Unity LevelPlay (ironSource) and Unity Ads</li>
+            <li>Unity Gaming Services</li>
           </ul>
           <p>
-            View their policy:{' '}
+            View their policies:{' '}
             <a
               href="https://policies.google.com/privacy"
               target="_blank"
@@ -73,15 +76,94 @@ export default function PolicyPage() {
             >
               Google Privacy Policy
             </a>
+            ,{' '}
+            <a
+              href="https://unity.com/legal/privacy-policy"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Unity Privacy Policy
+            </a>
           </p>
 
-          <h3>1.4 Children&apos;s Privacy</h3>
+          <h3>1.4 Shroomkeep</h3>
+          <p>
+            Shroomkeep does not use Google AdMob. This is what the game
+            collects and why:
+          </p>
+          <ul>
+            <li>
+              <strong>Guest account:</strong> on first launch the game creates
+              a guest account with Unity Gaming Services. It has a player ID
+              and needs no email, phone number or password.
+            </li>
+            <li>
+              <strong>Game progress:</strong> your save is stored on your
+              device and a copy is kept with Unity Cloud Save, so progress can
+              be restored.
+            </li>
+            <li>
+              <strong>Leaderboard:</strong> the display name and avatar you
+              choose, your hero and your best scores are shown to other
+              players on the leaderboards.
+            </li>
+            <li>
+              <strong>Analytics:</strong> Google Firebase Analytics receives
+              gameplay events (levels started and finished, tutorial steps,
+              screens opened, purchases, in-game currency earned and spent),
+              basic device information and your player ID.
+            </li>
+            <li>
+              <strong>Crash reports:</strong> Google Firebase Crashlytics
+              receives a report with device information and your player ID
+              when the game crashes.
+            </li>
+            <li>
+              <strong>Ads:</strong> rewarded video ads are optional and are
+              served through Unity LevelPlay (ironSource) and Unity Ads. These
+              services may use your device&apos;s advertising identifier. On
+              iOS the identifier is only available if you allow tracking in
+              the system prompt; if you decline, ads still work and are not
+              personalized.
+            </li>
+            <li>
+              <strong>Purchases:</strong> payments are handled by the App
+              Store or Google Play. We receive the product, price and a
+              receipt to deliver what you bought. We never receive your card
+              details.
+            </li>
+            <li>
+              <strong>Reminders:</strong> notifications are scheduled on your
+              device only, after you allow them. Nothing is sent to a server
+              for them.
+            </li>
+          </ul>
+          <p>
+            We do not sell your data. Analytics event data is kept for up to
+            14 months.
+          </p>
+
+          <h3>1.5 Deleting Your Account and Data</h3>
+          <p>
+            In Shroomkeep: Home &gt; tap the level badge at the top left &gt;
+            Player Info &gt; Delete account. This deletes your guest account,
+            your cloud save and the save on your device. It cannot be undone.
+          </p>
+          <p>
+            Your leaderboard entry may stay visible for a while after the
+            account is deleted. To have it removed, or to request deletion
+            when you no longer have the game installed, see{' '}
+            <Link href="/delete-data">how to delete your data</Link> or email
+            us at <a href={`mailto:${studioInfo.email}`}>{studioInfo.email}</a>.
+          </p>
+
+          <h3>1.6 Children&apos;s Privacy</h3>
           <p>
             We do not knowingly collect personal data from children under 13. If
             discovered, such data will be deleted immediately.
           </p>
 
-          <h3>1.5 Your Consent</h3>
+          <h3>1.7 Your Consent</h3>
           <p>By using our games, you consent to this privacy policy.</p>
 
           <h2>2. User Conduct</h2>
@@ -121,7 +203,7 @@ export default function PolicyPage() {
           </p>
           <ul>
             <li>Google Analytics for usage tracking</li>
-            <li>Google AdMob for personalized advertisements</li>
+            <li>Advertising services (Google AdMob, Unity LevelPlay) for advertisements</li>
             <li>Firebase for performance monitoring</li>
           </ul>
           <p>

@@ -19,7 +19,7 @@ export default function Footer() {
       <nav className="footer-nav" style={{ marginBottom: 'var(--sp-4)', opacity: 0.5 }}>
         <Link href="/terms" className="footer-link">Terms</Link>
         <span className="footer-divider">·</span>
-        <Link href="/privacy-policy" className="footer-link">Privacy</Link>
+        <Link href="/policy" className="footer-link">Privacy</Link>
       </nav>
       <p className="footer-copy">
         © {new Date().getFullYear()} The Under Cats. All games are the property of their respective owners.

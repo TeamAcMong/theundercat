@@ -42,7 +42,7 @@ export const metadata = {
     template: '%s | The Under Cats',
   },
   description: 'Dive into brain-teasing puzzle games crafted by The Under Cats. Challenge your wits, boost your logic, and have a blast with our handpicked collection!',
-  metadataBase: new URL('https://teamacmong.github.io/theundercat'),
+  metadataBase: new URL('https://games.under-cats.com'),
   openGraph: {
     title: 'The Under Cats — Indie Puzzle Game Studio',
     description: 'Brain-teasing puzzle games crafted with love by indie developers.',

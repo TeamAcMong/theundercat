@@ -125,7 +125,7 @@ export const studioInfo = {
   name: 'The Under Cats',
   logo: 'https://play-lh.googleusercontent.com/2GPZQk20ItKUFiq6ljOWCD9-q6TD2IdBLWqezpGUWR3j_b_NxN0NlObSGhU5Xdr0UZ1c=s94-rw',
   playStoreUrl: 'https://play.google.com/store/apps/dev?id=5609148763993571299',
-  email: 'khang1023@gmail.com',
+  email: 'dev.game.dreamtech@gmail.com',
   tagline: 'Dive into a handpicked selection of brain-teasing puzzle games. Test your wits, boost your logic skills, and have a blast!',
   founded: '2024',
   location: 'Vietnam',
