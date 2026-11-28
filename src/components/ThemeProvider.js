@@ -5,13 +5,15 @@ import { createContext, useContext, useState, useEffect } from 'react';
 const ThemeContext = createContext();
 
 export function ThemeProvider({ children }) {
-  const [theme, setTheme] = useState('diary'); // 'diary' | 'heist'
+  const [theme, setTheme] = useState('diary'); // 'diary' = light, 'heist' = dark
   const [mounted, setMounted] = useState(false);
 
   useEffect(() => {
     const savedTheme = localStorage.getItem('uc-theme');
     if (savedTheme) {
       setTheme(savedTheme);
+    } else if (window.matchMedia('(prefers-color-scheme: dark)').matches) {
+      setTheme('heist');
     }
     setMounted(true);
   }, []);
@@ -26,11 +28,13 @@ export function ThemeProvider({ children }) {
       document.body.classList.add('theme-diary', 'notebook-paper');
       document.body.classList.remove('theme-heist');
     }
-    localStorage.setItem('uc-theme', theme);
   }, [theme, mounted]);
 
+  // Only a choice the visitor made is remembered; until then the device's setting decides.
   const toggleTheme = () => {
-    setTheme(prev => prev === 'diary' ? 'heist' : 'diary');
+    const next = theme === 'diary' ? 'heist' : 'diary';
+    localStorage.setItem('uc-theme', next);
+    setTheme(next);
   };
 
   return (

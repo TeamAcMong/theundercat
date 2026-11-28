@@ -1,10 +1,9 @@
-import { Caveat, Nunito, Orbitron, JetBrains_Mono } from 'next/font/google';
+import { Caveat, Nunito } from 'next/font/google';
 import Footer from '@/components/Footer';
 import Navbar from '@/components/Navbar';
 import BackToTop from '@/components/BackToTop';
 import CursorGlow from '@/components/CursorGlow';
 import EasterEgg from '@/components/EasterEgg';
-import CctvHud from '@/components/CctvHud';
 import { ThemeProvider } from '@/components/ThemeProvider';
 import './globals.css';
 
@@ -19,20 +18,6 @@ const nunito = Nunito({
   subsets: ['latin'],
   weight: ['400', '700', '900'],
   variable: '--font-diary-body',
-  display: 'swap',
-});
-
-const orbitron = Orbitron({
-  subsets: ['latin'],
-  weight: ['400', '700', '900'],
-  variable: '--font-heist-display',
-  display: 'swap',
-});
-
-const jetbrains = JetBrains_Mono({
-  subsets: ['latin'],
-  weight: ['400', '700'],
-  variable: '--font-heist-body',
   display: 'swap',
 });
 
@@ -69,14 +54,17 @@ export const metadata = {
   },
 };
 
+const themeBootScript = `(function(){try{var t=localStorage.getItem('uc-theme');if(!t)t=matchMedia('(prefers-color-scheme: dark)').matches?'heist':'diary';if(t==='heist'){document.body.classList.remove('theme-diary','notebook-paper');document.body.classList.add('theme-heist');}}catch(e){}})();`;
+
 export default function RootLayout({ children }) {
   return (
-    <html lang="en" className={`${caveat.variable} ${nunito.variable} ${orbitron.variable} ${jetbrains.variable}`}>
-      <body className="theme-diary notebook-paper">
+    <html lang="en" className={`${caveat.variable} ${nunito.variable}`}>
+      <body className="theme-diary notebook-paper" suppressHydrationWarning>
+        {/* Sets the theme before the first paint, so a dark-mode visitor never sees a light flash. */}
+        <script dangerouslySetInnerHTML={{ __html: themeBootScript }} />
         <ThemeProvider>
           {/* Ambient Effects */}
           <EasterEgg />
-          <CctvHud />
           <div className="bg-gradient-animated" aria-hidden="true" />
           <div className="grid-pattern" aria-hidden="true" />
           

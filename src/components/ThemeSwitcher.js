@@ -5,18 +5,18 @@ import { useTheme } from './ThemeProvider';
 export default function ThemeSwitcher() {
   const { theme, toggleTheme, mounted } = useTheme();
 
-  if (!mounted) return <div className="theme-switcher-placeholder" style={{ width: '120px' }}></div>;
+  if (!mounted) return <div className="theme-switcher-placeholder" style={{ width: '84px' }}></div>;
 
   return (
     <button 
       onClick={toggleTheme}
       className="theme-switcher"
-      title="Toggle Theme"
-      aria-label="Toggle Theme"
+      title="Switch between light and dark"
+      aria-label="Switch between light and dark"
       style={{
-        background: theme === 'diary' ? 'var(--primary-light)' : 'rgba(124, 58, 237, 0.2)',
-        color: theme === 'diary' ? 'var(--text-primary)' : 'var(--secondary-light)',
-        border: `1px solid ${theme === 'diary' ? 'var(--border-default)' : 'var(--border-glow)'}`,
+        background: theme === 'diary' ? 'var(--primary-light)' : 'var(--bg-elevated)',
+        color: 'var(--text-primary)',
+        border: '1px solid var(--border-default)',
         padding: '0.25rem 0.75rem',
         borderRadius: '9999px',
         fontFamily: 'var(--font-display)',
@@ -27,7 +27,7 @@ export default function ThemeSwitcher() {
         whiteSpace: 'nowrap',
       }}
     >
-      {theme === 'diary' ? '📔 Diary Mode' : '🥷 Heist Mode'}
+      {theme === 'diary' ? '☀️ Light' : '🌙 Dark'}
     </button>
   );
 }
