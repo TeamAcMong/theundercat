@@ -19,7 +19,7 @@ export default function PolicyPage() {
       <main className="page-main">
         <div className="content-box fade-in delay-3">
           <p className="effective-date">
-            <strong>Effective Date:</strong> 28/11/2026
+            <strong>Effective Date:</strong> 04/12/2026
           </p>
 
           <p>
@@ -66,6 +66,7 @@ export default function PolicyPage() {
             <li>Google Play Services</li>
             <li>Unity LevelPlay (ironSource) and Unity Ads</li>
             <li>Unity Gaming Services</li>
+            <li>Meta (Facebook SDK, App Events)</li>
           </ul>
           <p>
             View their policies:{' '}
@@ -83,6 +84,14 @@ export default function PolicyPage() {
               rel="noopener noreferrer"
             >
               Unity Privacy Policy
+            </a>
+            ,{' '}
+            <a
+              href="https://www.facebook.com/privacy/policy/"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Meta Privacy Policy
             </a>
           </p>
 
@@ -125,6 +134,17 @@ export default function PolicyPage() {
               iOS the identifier is only available if you allow tracking in
               the system prompt; if you decline, ads still work and are not
               personalized.
+            </li>
+            <li>
+              <strong>Measuring our ads:</strong> the Meta (Facebook) SDK
+              sends Meta the install and each launch of the game, level and
+              tutorial progress, ad revenue and purchases (product and price),
+              with basic device information and an anonymous ID the SDK
+              creates. Your device&apos;s advertising identifier is included
+              only where it is available; on iOS that means only if you allow
+              tracking in the system prompt. Meta uses this to tell us which
+              of our ads brought players to the game. The game does not use
+              Facebook Login and never receives your Facebook profile.
             </li>
             <li>
               <strong>Purchases:</strong> payments are handled by the App
@@ -204,6 +224,7 @@ export default function PolicyPage() {
           <ul>
             <li>Google Analytics for usage tracking</li>
             <li>Advertising services (Google AdMob, Unity LevelPlay) for advertisements</li>
+            <li>Meta App Events for measuring our advertising</li>
             <li>Firebase for performance monitoring</li>
           </ul>
           <p>
