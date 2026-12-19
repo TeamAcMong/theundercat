@@ -19,7 +19,7 @@ export default function PolicyPage() {
       <main className="page-main">
         <div className="content-box fade-in delay-3">
           <p className="effective-date">
-            <strong>Effective Date:</strong> 04/12/2026
+            <strong>Effective Date:</strong> 19/12/2026
           </p>
 
           <p>
@@ -163,7 +163,52 @@ export default function PolicyPage() {
             14 months.
           </p>
 
-          <h3>1.5 Deleting Your Account and Data</h3>
+          <h3>1.5 Your Choices in Europe (Shroomkeep)</h3>
+          <p>
+            If your phone is set to a country in the European Union, the
+            European Economic Area, the United Kingdom or Switzerland,
+            Shroomkeep asks on first launch whether you agree to two things:
+          </p>
+          <ul>
+            <li>
+              <strong>Personalized ads:</strong> Unity LevelPlay and Unity Ads
+              may use your device&apos;s advertising identifier to choose the
+              ads you see, and the Meta SDK measures which of our ads brought
+              you to the game (see &quot;Measuring our ads&quot; above).
+            </li>
+            <li>
+              <strong>Measuring the game:</strong> Google Firebase Analytics
+              receives the gameplay events listed above so we can see how the
+              game is played and improve it.
+            </li>
+          </ul>
+          <p>
+            You can accept both, decline both, or choose each one under
+            &quot;Manage options&quot;. Declining changes nothing in the
+            game: every level, reward and feature stays available. If you
+            decline personalized ads, rewarded ads still play but are not
+            personalized, and the Meta SDK is not started. If you decline
+            measurement, Firebase Analytics does not collect events. Until
+            you answer, neither is used.
+          </p>
+          <p>
+            Crash reports (Google Firebase Crashlytics) are always sent,
+            because we need them to keep the game working.
+          </p>
+          <p>
+            You can change your answer at any time in Shroomkeep: Settings
+            &gt; Privacy options. On iOS the system may also ask whether the
+            game may track you; that question is separate, and the
+            advertising identifier is only available if you allow both.
+          </p>
+          <p>
+            You also have the right to access, correct, export or delete your
+            data, and to complain to your local data protection authority.
+            For any of these, email us at{' '}
+            <a href={`mailto:${studioInfo.email}`}>{studioInfo.email}</a>.
+          </p>
+
+          <h3>1.6 Deleting Your Account and Data</h3>
           <p>
             In Shroomkeep: Home &gt; tap the level badge at the top left &gt;
             Player Info &gt; Delete account. This deletes your guest account,
@@ -177,14 +222,19 @@ export default function PolicyPage() {
             us at <a href={`mailto:${studioInfo.email}`}>{studioInfo.email}</a>.
           </p>
 
-          <h3>1.6 Children&apos;s Privacy</h3>
+          <h3>1.7 Children&apos;s Privacy</h3>
           <p>
             We do not knowingly collect personal data from children under 13. If
             discovered, such data will be deleted immediately.
           </p>
 
-          <h3>1.7 Your Consent</h3>
-          <p>By using our games, you consent to this privacy policy.</p>
+          <h3>1.8 Your Consent</h3>
+          <p>
+            By using our games, you agree to this privacy policy. Where the
+            law asks for your consent, as in the European countries listed in
+            section 1.5, we ask for it in the game and only use your data for
+            those purposes if you say yes.
+          </p>
 
           <h2>2. User Conduct</h2>
           <p>
